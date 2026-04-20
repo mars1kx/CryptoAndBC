@@ -1,8 +1,11 @@
-require("@nomicfoundation/hardhat-toolbox");
-require("dotenv").config();
+import "@nomicfoundation/hardhat-toolbox";
+import "@openzeppelin/hardhat-upgrades";
+import dotenv from "dotenv";
+dotenv.config();
 
-module.exports = {
-  solidity: "0.8.20",
+/** @type import('hardhat/config').HardhatUserConfig */
+export default {
+  solidity: "0.8.24",
   networks: {
     sepolia: {
       url: process.env.SEPOLIA_URL,
