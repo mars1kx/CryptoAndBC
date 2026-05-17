@@ -1,0 +1,8 @@
+{
+  "name": "Character 6",
+  "image": "ipfs://bafkreifraa2pa527xq62cfziyqph53dwydr7pngnbc7daewxhm2mruatpy",
+  "attributes": [
+    { "trait_type": "Color", "value": "Orange" },
+    { "trait_type": "Speed", "value": "70" }
+  ]
+}

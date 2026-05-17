@@ -1,0 +1,8 @@
+{
+  "name": "Character 4",
+  "image": "ipfs://bafkreifgboedqsekasts5iq6tvftyqd6siy3zm2yo52ymie7jz6ijsqhby",
+  "attributes": [
+    { "trait_type": "Color", "value": "Green" },
+    { "trait_type": "Speed", "value": "60" }
+  ]
+}

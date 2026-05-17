@@ -1,0 +1,9 @@
+{
+  "name": "My Visit Card",
+  "description": "Student Visit Card for Blockchain Course",
+  "image": "ipfs://bafkreibcqb5swbgn5fpzmknk22ai7qmfyw72rmv2sufxuby4hlyx2sxpxm",
+  "attributes": [
+    { "trait_type": "StudentName", "value": "Maksim Ahafonau" },
+    { "trait_type": "Course", "value": "Blockchain 101" }
+  ]
+}

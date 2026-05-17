@@ -1,0 +1,8 @@
+{
+  "name": "Character 3",
+  "image": "ipfs://bafkreihx673av7nkrnljt57q6divzuttqsyrk2ptxjqnclzenz5my3kvne",
+  "attributes": [
+    { "trait_type": "Color", "value": "Yellow" },
+    { "trait_type": "Speed", "value": "80" }
+  ]
+}
